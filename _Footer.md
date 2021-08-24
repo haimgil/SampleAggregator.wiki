@@ -1,1 +1,1 @@
-![Aggregator service](https://drive.google.com/file/d/1Mb5-7WgMHAWS-3wrVC49N8yOU5msWbHb/view?usp=sharing)
+![Aggregator service](https://drive.google.com/file/d/1LCCxEAkRx3ATkEem3RFTBNwR7QmoB3am/view?usp=sharing)
